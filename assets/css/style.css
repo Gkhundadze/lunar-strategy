@@ -1,0 +1,77 @@
+:root {
+    /* colors */
+    --primary: #7C14FD;
+    --light: #fff;
+    --dark: #000;
+
+    /* typography */
+    --heading-1: 76px;
+    --heading-2-small: 52px;
+    --heading-2-large: 64px;
+    --heading-3: 32px;
+    --base: 18px;
+
+    /* sizes */
+
+
+}
+
+/* utils */
+.container {
+    max-width: 1400px;
+    margin-inline: auto;
+}
+.flex {
+    display: flex;
+}
+
+.align-center {
+    align-items: center;
+}
+
+
+
+
+header {
+    padding: 30px 100px;
+    font-size: var(--base);
+    font-weight: 500;
+    text-transform: capitalize;
+    background-color: var(--light);
+    .header-inner {
+        display: flex;
+        justify-content: space-between;
+        .logo-wrapper {
+            img {
+
+            }
+        }
+        nav {
+            margin-right: 60px;
+            ul {
+                gap: 50px;
+                li {
+                    a {
+                        color: var(--dark);
+                    }
+                    &:last-of-type{
+                        a {
+                            gap: 8px;
+                        }
+                    }
+                }
+            }
+        }
+        .cta-wrapper {
+            button {
+                padding: 14px 28px;
+                text-transform: inherit;
+                background-color: transparent;
+                border: 1px solid var(--primary);
+                border-radius: 30px;
+                cursor: pointer;
+                color: var(--primary);
+            }
+        }
+    }
+}
