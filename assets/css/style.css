@@ -21,6 +21,7 @@
     max-width: 1400px;
     margin-inline: auto;
 }
+
 .flex {
     display: flex;
 }
@@ -38,23 +39,27 @@ header {
     font-weight: 500;
     text-transform: capitalize;
     background-color: var(--light);
+
     .header-inner {
         display: flex;
         justify-content: space-between;
-        .logo-wrapper {
-            img {
 
-            }
+        .logo-wrapper {
+            img {}
         }
+
         nav {
             margin-right: 60px;
+
             ul {
                 gap: 50px;
+
                 li {
                     a {
                         color: var(--dark);
                     }
-                    &:last-of-type{
+
+                    &:last-of-type {
                         a {
                             gap: 8px;
                         }
@@ -62,6 +67,7 @@ header {
                 }
             }
         }
+
         .cta-wrapper {
             button {
                 padding: 14px 28px;
@@ -71,7 +77,94 @@ header {
                 border-radius: 30px;
                 cursor: pointer;
                 color: var(--primary);
+                
             }
         }
     }
+}
+
+section.hero {
+    position: relative;
+    background-image: url(../images/hero-background.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    padding-block: 210px 350px;
+    background-size: contain;
+    &::after{
+        content: "";
+        display: block;
+        position:absolute ;
+        bottom: 0;
+        height: 300px;
+        width: 100%;
+        background-color: #7d14fd43;
+
+
+
+    }
+    .content {
+        max-width: 635px;
+
+        h1 {
+            font-size: var(--heading-1);
+            font-weight: 700;
+            line-height: 116%;
+            letter-spacing: -1.5%;
+            position: relative;
+
+
+            span {
+                color: var(--primary);
+
+            }
+            &::before{
+                content: "";
+                /* display: block; */
+                height: 20px;
+                width: 88%;
+                background-color: var(--primary);
+                opacity: 0.2;
+                position: absolute;
+                z-index: 2;
+                top: 35%;
+            }
+
+        }
+
+        >div {
+            margin-block: 35px;
+            p {
+                font-size: 24px;
+                font-weight: 600;
+                line-height: 120%;
+                margin-bottom: 10px;
+
+            }
+
+            .partners-wrapper {
+                gap: 40px;
+
+                img {}
+
+            }
+
+
+
+        }
+
+        button {
+            padding: 24px 55px;
+            border-radius: 20px;
+            background-color: var(--primary);
+            color: var(--light);
+            box-shadow: 0 26px 46px 0 #7C14FDA6;
+            border: none;
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: capitalize;
+            cursor: pointer;
+
+        }
+    }
+
 }
