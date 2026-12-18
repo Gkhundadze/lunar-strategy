@@ -19,6 +19,7 @@
 /* utils */
 .container {
     max-width: 1400px;
+    width: 90%;
     margin-inline: auto;
 }
 
@@ -28,6 +29,32 @@
 
 .align-center {
     align-items: center;
+}
+
+.lunar-underline{
+    position: relative;
+   
+    &::after{
+        content: "";
+        display: block;
+        height: 3px;
+        width: 89px;
+        background: linear-gradient(90deg,rgba(124, 20, 253, 1) 0%, rgba(124, 20, 253, 0.53) 100%);
+        position: absolute;
+        left: 50%;
+        bottom: -20px;
+        transform: translateX(-50%);
+
+    }
+     &_start{
+        &::after{
+            left: 0;
+            transform:translateX(0);
+        }
+    }
+
+    
+
 }
 
 
@@ -167,4 +194,79 @@ section.hero {
         }
     }
 
+}
+
+section.how-it-works{
+    padding-block: 40px;
+     
+    h2{
+        font-size: var(--heading-2-small);
+        line-height: 137%;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 90px;
+        
+        
+
+    }
+    ol{
+        counter-reset: step;
+    
+        li{
+            position: relative;
+            max-width: 970px;
+            counter-increment: step;
+
+
+            &::before{
+                content: counter(step, decimal-leading-zero);
+                display: block;
+                font-size: 144px;
+                font-weight: 700;
+                line-height: 45%;
+                color: var(--primary);
+                opacity: 5%;
+                position: absolute;
+                top: 0;
+                left: 0;
+                transform: translate(-50%,-50%);
+                
+
+            }
+            
+            &:nth-child(even){
+                margin-left: auto;
+            }
+            article{
+                
+                gap: 64px;
+                padding-block: 33px;
+                padding-right: 75px;
+                border-radius: 10px;
+                box-shadow: 0 69px 114px 0 #7C14FD14;
+                border:1px solid black;
+                /* margin-left: auto; */
+                
+                
+                img{
+
+                }
+                div{
+                    h3{
+                        font-weight: 700;
+                        font-size: var(--heading-3);
+                        color: var(--primary);
+                        line-height: 137%;
+
+                    }
+                    p{
+                        font-size: var(--base);
+                        font-weight: 600;
+                        line-height: 171%;
+                    }
+                }
+            }
+        }
+    }
+        
 }
