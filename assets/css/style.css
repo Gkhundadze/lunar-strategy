@@ -34,6 +34,7 @@
 .lunar-underline{
     position: relative;
    
+   
     &::after{
         content: "";
         display: block;
@@ -45,14 +46,11 @@
         bottom: -20px;
         transform: translateX(-50%);
 
+    } 
+    &.lunar-underline__start::after {
+        left: 0;
+        transform: translateX(0);
     }
-     &_start{
-        &::after{
-            left: 0;
-            transform:translateX(0);
-        }
-    }
-
     
 
 }
@@ -117,6 +115,7 @@ section.hero {
     background-position: right;
     padding-block: 210px 350px;
     background-size: contain;
+
     &::after{
         content: "";
         display: block;
@@ -216,6 +215,25 @@ section.how-it-works{
             position: relative;
             max-width: 970px;
             counter-increment: step;
+            /* border:1px solid black; */
+              z-index: calc(sibling-count() - sibling-index());
+
+
+            &+li{
+                /* background-color: #7C14FD; */
+                margin-top: -10px;
+                 
+            }
+
+
+            /* &:not(:first-child){
+                
+                article{
+                    top: -10px;
+
+
+                }
+            } */
 
 
             &::before{
@@ -236,7 +254,17 @@ section.how-it-works{
             
             &:nth-child(even){
                 margin-left: auto;
+
+                &::before{
+                 right: 0;
+                 left: unset;
+                 transform: translate(50%,-50%);
+
+                }
+
+            
             }
+
             article{
                 
                 gap: 64px;
@@ -244,8 +272,10 @@ section.how-it-works{
                 padding-right: 75px;
                 border-radius: 10px;
                 box-shadow: 0 69px 114px 0 #7C14FD14;
-                border:1px solid black;
+                /* border:1px solid black; */
                 /* margin-left: auto; */
+                position: relative;
+                
                 
                 
                 img{
@@ -257,6 +287,9 @@ section.how-it-works{
                         font-size: var(--heading-3);
                         color: var(--primary);
                         line-height: 137%;
+                        margin-bottom: 35px;
+                        text-transform: capitalize;
+                        
 
                     }
                     p{
