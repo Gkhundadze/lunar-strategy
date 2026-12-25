@@ -33,7 +33,7 @@
     display: flex;
 }
 
-.i-flex{
+.i-flex {
     display: inline-flex;
 }
 
@@ -41,13 +41,17 @@
     align-items: center;
 }
 
-.justify-center{
+.justify-center {
     justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
 }
 
 
 .lunar-underline {
-    
+
     position: relative;
 
 
@@ -84,7 +88,8 @@
 
 h1,
 h2,
-h3 {
+h3,
+h4 {
     font-family: product-sans;
     text-transform: capitalize;
 }
@@ -96,6 +101,26 @@ input {
     font-family: "Hanken Grotesk", sans-serif;
 }
 
+section {
+    .wrapper {
+        gap: 66px;
+    }
+    .content {
+        button {
+            padding: 24px 55px;
+            border-radius: 20px;
+            background-color: var(--primary);
+            color: var(--light);
+            box-shadow: 0 26px 46px 0 #7C14FDA6;
+            border: none;
+            font-size: 24px;
+            font-weight: 700;
+            text-transform: capitalize;
+            cursor: pointer;
+            gap: 36px;
+        }
+    }
+}
 
 
 
@@ -222,19 +247,7 @@ section.hero {
 
         }
 
-        button {
-            padding: 24px 55px;
-            border-radius: 20px;
-            background-color: var(--primary);
-            color: var(--light);
-            box-shadow: 0 26px 46px 0 #7C14FDA6;
-            border: none;
-            font-size: 24px;
-            font-weight: 700;
-            text-transform: capitalize;
-            cursor: pointer;
 
-        }
     }
 
 }
@@ -449,69 +462,137 @@ section.testimonials {
 
 }
 
- section.digital-marketing{
+section.digital-marketing {
     background-color: var(--primary);
     padding-block: 145px;
     color: var(--light);
     padding-left: 5%;
 
-    .wrapper{
-        gap: 66px;
+    h2 {
+        font-size: var(--heading-2-large);
 
-         h2{
-            font-size: var(--heading-2-large);
-            
-        }
+    }
 
-      ul{
+    ul {
         gap: 40px;
         overflow-x: scroll;
-        
-        li{
+
+        li {
             flex-shrink: 0;
-            article{
+
+            article {
                 max-width: 544px;
                 background-color: #9642FF;
                 box-shadow: 0 69px 114px 0 #7C14FD14;
                 padding: 50px;
                 border-radius: 50px;
-                
-;
-                h3{
+
+                h3 {
                     font-size: var(--heading-3);
                     line-height: 57px;
                     letter-spacing: -1px;
 
                 }
-                p{
+
+                p {
                     font-size: var(--base);
                     margin-block: 6px 48px;
                     line-height: 28px;
 
                 }
-                a{
+
+                a {
                     gap: 36px;
                     padding: 20px 36px;
                     border-radius: 20px;
                     box-shadow: 0 26px 46px 0 #8A30FB;
                     background-color: var(--light);
-                    color:var(--dark);
+                    color: var(--dark);
                     font-size: 19px;
                     line-height: 30px;
                     text-transform: capitalize;
                     font-weight: 700;
-                    
 
 
-                    svg{
-                    }
+
+                    svg {}
 
                 }
             }
         }
-      }
     }
-     
-   
+}
 
- }
+section.why-us {
+    background-image: url(../images/lunar-strategy-illustration.jpg);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
+    padding-block: 245px;
+
+    .content {
+        max-width: 694px;
+        h2 {
+            font-size: var(--heading-2-small);
+            line-height: 147%;
+            text-align: center;
+        }
+
+        p {
+            margin-block: 18px 80px;
+            line-height: 42px;
+            letter-spacing: .2px;
+            font-size: 26px;
+        }
+    }
+}
+
+footer {
+    padding-block: 145px;
+    background-color: var(--primary);
+    color: var(--light);
+    font-size: var(--base);
+    line-height: 31px;
+    letter-spacing: .2px;
+    text-transform: capitalize;
+    .column {
+        >a {
+            img {
+                margin-bottom: 40px;
+            }
+        }
+        h4 {
+            font-size: calc(var(--base) + 4px);
+            margin-bottom: 27px;
+        }
+        address {
+            max-width: 206px;
+        }
+        .social-icons {
+            margin-top: 40px;
+            gap: 22px;
+            a {
+                transition-duration: .4s;
+                &:hover {
+                    transform: scale(1.1) rotate(360deg);
+                }
+            }
+        }
+        nav {
+           a {
+            display: inline-block;
+            transition-duration: .4s;
+            &:hover {
+                transform: scale(1.1);
+
+            }
+           } 
+        }
+        .frame {
+            background-color: #9A48FF;
+            width: 390px;
+            height: 228px;
+            border-radius: 20px;
+        }
+    }
+}
